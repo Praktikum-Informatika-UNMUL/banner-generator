@@ -1,0 +1,10 @@
+[project]
+name = "banner-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=12.1.0",
+    "cairosvg>=2.7.1",
+]
