@@ -1,4 +1,39 @@
-Yang akan tergenerate
-- dari variable constants classes = ["A1","A2", "B1", "B2", "C1", "C2"] untuk banner square dan classroom
-- banner community whatsapp hanya nama mata kuliah (course) dan year
-- banner grup whatsapp untuk aslab hanya tambahan aslab di bawahnya nama mata kuliah (course) dan year
+# Banner Generator
+
+Gunakan script `main.py` untuk generate banner (Classroom/Whatsapp)
+
+## Prerequisite
+
+Install UV
+
+### Windows
+
+```
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+### Linux & Mac
+
+```
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+## How to use
+
+Clone repo ini:
+
+```
+https://github.com/Praktikum-Informatika-UNMUL/banner-generator
+```
+
+Install deps:
+
+```
+uv sync
+```
+
+Run `main.py`:
+
+```
+uv run main.py
+```
